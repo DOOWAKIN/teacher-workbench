@@ -1,0 +1,25 @@
+# Python runtime
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local classroom data: never publish student rosters or submissions
+data/*
+!data/.gitkeep
+.qa-data/
+backups/
+
+# Runtime and OS files
+*.log
+*.pid
+*.token
+.DS_Store
+Thumbs.db
+
+# Local delivery archives
+*.zip
+*.sha256.txt
+
+# Editor settings
+.vscode/
+.idea/
