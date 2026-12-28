@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>教师端 · 信息老师上课工作台</title>
+  <link rel="stylesheet" href="/static/style.css?v=2.2.0">
+</head>
+<body>
+<div class="login-page" id="loginPage">
+  <section class="login-story">
+    <div class="login-brand"><span class="brand-mark">知</span><span>信息老师上课工作台</span></div>
+    <div class="login-copy">
+      <span class="eyebrow">CLASSROOM MADE SIMPLE</span>
+      <h1>把课堂管理，<br>留在一张工作台里。</h1>
+      <p>从学生入座到签到，从作业提交到自动评分，一台教师机即可管理整间信息教室。</p>
+    </div>
+    <div class="login-feature-grid">
+      <div><i data-icon="seat"></i><b>固定座位</b><span>IP 自动识别</span></div>
+      <div><i data-icon="checkin"></i><b>课堂签到</b><span>动态口令验证</span></div>
+      <div><i data-icon="homework"></i><b>作业收发</b><span>版本与风控</span></div>
+      <div><i data-icon="exam"></i><b>题库考试</b><span>自动评分复核</span></div>
+    </div>
+  </section>
+  <main id="loginView" class="login-card">
+    <div class="login-symbol"><i data-icon="teacher"></i></div>
+    <span class="eyebrow">TEACHER LOGIN</span>
+    <h2>欢迎回来，老师</h2>
+    <p>登录后开始管理今天的课堂</p>
+    <label class="field"><span>教师账号</span><input id="loginUser" value="admin" autocomplete="username"></label>
+    <label class="field"><span>登录密码</span><input id="loginPass" type="password" value="admin123" autocomplete="current-password"></label>
+    <button class="btn primary login-submit" id="loginBtn">登录工作台 <i data-icon="arrow"></i></button>
+    <div class="login-note">默认密码 admin123，首次登录后请在系统设置中修改</div>
+  </main>
+</div>
+
+<div id="appView" class="app-view" style="display:none">
+  <aside class="app-sidebar" id="appSidebar">
+    <div class="sidebar-brand"><span class="brand-mark">知</span><div><b>课堂工作台</b><small>信息科技 · 教师端</small></div></div>
+    <nav class="sidebar-nav" id="sideNav" aria-label="主导航">
+      <div class="nav-section"><span class="nav-section-label">总览</span>
+        <button class="nav-btn active" data-tab="dashboard"><i data-icon="dashboard"></i><span class="label">工作台首页</span></button>
+      </div>
+      <div class="nav-section"><span class="nav-section-label">课前准备</span>
+        <button class="nav-btn" data-tab="classes"><i data-icon="class"></i><span class="label">班级与名单</span></button>
+        <button class="nav-btn" data-tab="seating"><i data-icon="seat"></i><span class="label">座位排布</span></button>
+        <button class="nav-btn" data-tab="iplan"><i data-icon="network"></i><span class="label">IP 排布核对</span></button>
+      </div>
+      <div class="nav-section"><span class="nav-section-label">课堂管理</span>
+        <button class="nav-btn" data-tab="lesson"><i data-icon="checkin"></i><span class="label">课堂签到</span><span class="nav-dot" id="lessonNavDot" hidden></span></button>
+        <button class="nav-btn" data-tab="homework"><i data-icon="homework"></i><span class="label">作业管理</span></button>
+        <button class="nav-btn" data-tab="exam"><i data-icon="exam"></i><span class="label">题库与考试</span></button>
+      </div>
+      <div class="nav-section"><span class="nav-section-label">系统</span>
+        <button class="nav-btn" data-tab="system"><i data-icon="settings"></i><span class="label">备份与设置</span></button>
+      </div>
+    </nav>
+    <div class="sidebar-foot"><span class="connection-dot"></span><div><b>教师机已连接</b><small id="sidebarVersion">本地服务 · v2.2.0</small></div></div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="app-stage">
+    <header class="app-topbar">
+      <div class="topbar-left"><button class="icon-btn mobile-menu" id="mobileMenuBtn" aria-label="打开菜单"><i data-icon="menu"></i></button><div><span class="topbar-kicker">信息科技课堂</span><b id="topbarTitle">工作台首页</b></div></div>
+      <div class="topbar-actions">
+        <span class="network-status"><i></i><span>局域网运行中</span></span>
+        <a class="topbar-link" href="/student" target="_blank"><i data-icon="monitor"></i><span>学生端预览</span></a>
+        <button class="teacher-profile" id="logoutBtn" title="退出登录"><span>师</span><div><b>教师</b><small>退出登录</small></div><i data-icon="logout"></i></button>
+      </div>
+    </header>
+    <main class="app-main" id="content" tabindex="-1"></main>
+    <footer class="app-footer">数据保存在本机 · 退出服务时自动备份 <span>信息老师上课工作台</span></footer>
+  </div>
+</div>
+<script src="/static/common.js?v=2.2.0"></script>
+<script src="/static/teacher.js?v=2.2.0"></script>
+</body>
+</html>
